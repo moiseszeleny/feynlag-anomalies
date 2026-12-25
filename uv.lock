@@ -246,16 +246,16 @@ wheels = [
 
 [[package]]
 name = "feynlag"
-version = "0.5.2"
+version = "0.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "numpy", version = "2.5.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
     { name = "sympy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d3/58/ccc9ba729ca5dc0f2a99d3b1dcbdcac020dd9a9ee24bc7738ebb7d20d648/feynlag-0.5.2.tar.gz", hash = "sha256:2319a23f658e020f26f8f05b0490b53183ae13eeb4af8021fb310e2e3985be3c", size = 271691, upload-time = "2026-11-22T06:29:02.211Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a2/8d/857bc6ae8af1b78a8cc105c67f942875cf8022a91c94291b29f9c90fcf41/feynlag-0.6.0.tar.gz", hash = "sha256:297c74358c95e5ea945ddb6b14aa560b178e4b3f91e47d0a0f1b1142405c795d", size = 275368, upload-time = "2026-12-25T05:33:53.646Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d0/20/70f4113e474885f483080ed506bc707fc4534a51e4bf4a0ed86d94f56c3f/feynlag-0.5.2-py3-none-any.whl", hash = "sha256:a14f0c24874c5dabdb0a7a19949ef7c4ce9b4e1139b40002fc0828425b64ea2e", size = 291443, upload-time = "2026-11-22T06:29:00.715Z" },
+    { url = "https://files.pythonhosted.org/packages/0a/12/59f56b2cd18a9f01c3a4c6292d2c00726ddfd72c7260096ddc4cb08980ca/feynlag-0.6.0-py3-none-any.whl", hash = "sha256:b3640c28513103933256773026662375d1ef81801a84001027f4c0b0acda9556", size = 294866, upload-time = "2026-12-25T05:33:51.995Z" },
 ]
 
 [[package]]
@@ -284,8 +284,8 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "feynlag", specifier = "==0.5.2" },
-    { name = "feynlag-models", git = "https://github.com/moiseszeleny/feynlag-models.git?rev=5f4456330a957aaf5f9977cecef16a1c00cf3655" },
+    { name = "feynlag", specifier = "==0.6.0" },
+    { name = "feynlag-models", git = "https://github.com/moiseszeleny/feynlag-models.git?rev=a6b22fb15d344f6b314158a70a9a534fdabe2fbb" },
     { name = "nbconvert", marker = "extra == 'dev'" },
     { name = "nbmake", marker = "extra == 'dev'" },
     { name = "numpy" },
@@ -301,7 +301,7 @@ provides-extras = ["dev"]
 [[package]]
 name = "feynlag-models"
 version = "0.1.0"
-source = { git = "https://github.com/moiseszeleny/feynlag-models.git?rev=5f4456330a957aaf5f9977cecef16a1c00cf3655#5f4456330a957aaf5f9977cecef16a1c00cf3655" }
+source = { git = "https://github.com/moiseszeleny/feynlag-models.git?rev=a6b22fb15d344f6b314158a70a9a534fdabe2fbb#a6b22fb15d344f6b314158a70a9a534fdabe2fbb" }
 dependencies = [
     { name = "feynlag" },
     { name = "jsonschema" },
